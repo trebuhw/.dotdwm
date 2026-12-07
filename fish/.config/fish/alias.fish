@@ -161,6 +161,7 @@ alias oda='cd $HOME/OneDrive/02\ Areas/ && ls' # przejdź do folderu pCloudDrive
 alias odr='cd $HOME/OneDrive/03\ Resources/ && ls' # przejdź do folderu pCloudDrive
 alias dok='cd $HOME/Dokumenty/ && ls' # przejdź do folderu Dokumenty
 alias odn='cd $HOME/OneDrive/02\ Areas/Notes/ && ls' # przejdź do folderu Dokumenty
+alias cob='cd $HOME/Obsidian/ && ls' # przejdź do folderu Obsidian
 alias gh='cd $HOME/GitHub/ && ls' # przejdź do folderu GitHub
 alias ghm='cd $HOME/GitHub/Moje/ && ls' # przejdź do folderu z własnymi repozytoriami
 alias ghf='cd $HOME/GitHub/Moje/fedora/ && ls' # przejdź do folderu repozytorium fedora
