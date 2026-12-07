@@ -34,6 +34,9 @@ run ~/.config/suckless/scripts/battery-monitor.sh
 pkill -f clipboard.sh
 clipboard.sh --daemon &
 
+# Obsidian
+flatpak run md.obsidian.Obsidian
+
 # Pcloud drive
 # ~/.config/pcloud/pcloud-launcher.sh &
 
