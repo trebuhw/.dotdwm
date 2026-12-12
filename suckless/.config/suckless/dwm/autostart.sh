@@ -23,6 +23,11 @@ killall -q picom
 while pgrep -x picom >/dev/null; do sleep 0.1; done
 picom -b --config ~/.config/suckless/picom/picom.conf
 
+# Google Drive – montowanie przed pojawieniem się pulpitu
+if ! mountpoint -q "$HOME/GoogleDrive"; then
+  ~/.config/suckless/scripts/rclone-gdrive-start.sh
+fi
+
 # Usługi działające w pętli wywoływane przez funkcję run
 # Monitor poziomu baterii
 run ~/.config/suckless/scripts/battery-monitor.sh
@@ -35,13 +40,10 @@ pkill -f clipboard.sh
 clipboard.sh --daemon &
 
 # Obsidian
-flatpak run md.obsidian.Obsidian
+flatpak run md.obsidian.Obsidian &
 
 # Pcloud drive
 # ~/.config/pcloud/pcloud-launcher.sh &
-
-# Google Drive (rclone) - mount + rozgrzewanie cache w tle
-# ~/.config/suckless/scripts/rclone-gdrive-start.sh &
 
 # OneDrive (rclone) - mount + rozgrzewanie cache w tle
 # ~/.config/suckless/scripts/rclone-onedrive-start.sh &
