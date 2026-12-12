@@ -34,14 +34,15 @@ static const Rule rules[] = {
 	 *	WM_CLASS(STRING) = instance, class
 	 *	WM_NAME(STRING) = title
 	 */
-	/* class 							instance    title       tags mask     isfloating   monitor    float x,y,w,h         floatborderpx*/
-	{ "Blueman-manager",  NULL,       NULL,       0,            1,           -1, 				485,190,950,700,  		-1 },
-	{ "Galculator", 			NULL,       NULL,       0,            1,           -1,        1550,730,10, 10,      -1 },
-	{ "pavucontrol",      NULL,       NULL,       0,            1,           -1, 				485,190,950,700, 		  -1 },
-	{ "Thunar", 				  NULL,       NULL,       0,            1,           -1, 				375,135,1170,820, 	  -1 },
-	{ "St", 						  NULL,       NULL,       0,            1,           -1, 				410,151,1100,778,  	  -1 },
-	{ "kitty", 					  NULL,       NULL,       0,            1,           -1, 				410,151,1100,778, 	  -1 },
-	{ "gnome-calculator", NULL,       NULL,       0,            1,           -1, 				485,190,385,616, 		  -1 },
+	/* class 							    instance    title       tags mask     isfloating   monitor    float x,y,w,h         floatborderpx*/
+	{ "Blueman-manager",      NULL,       NULL,       0,            1,           -1, 				485,190,950,700,  		-1 },
+	{ "Galculator", 			    NULL,       NULL,       0,            1,           -1,        1550,730,10, 10,      -1 },
+	{ "pavucontrol",          NULL,       NULL,       0,            1,           -1, 				485,190,950,700, 		  -1 },
+	{ "Thunar", 				      NULL,       NULL,       0,            1,           -1, 				375,135,1170,820, 	  -1 },
+	{ "St", 						      NULL,       NULL,       0,            1,           -1, 				410,151,1100,778,  	  -1 },
+	{ "kitty", 					      NULL,       NULL,       0,            1,           -1, 				410,151,1100,778, 	  -1 },
+	{ "md.obsidian.Obsidian", NULL,       NULL,       0,            1,           -1,        181,55,1558,970,      -1 },
+  { "gnome-calculator",     NULL,       NULL,       0,            1,           -1, 				485,190,385,616, 		  -1 },
 };
 
 /* layout(s) */
