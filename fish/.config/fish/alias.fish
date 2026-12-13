@@ -154,22 +154,17 @@ alias repho='rename-photos.sh' # skrypt do zmiany nazw zdjęć
 
 # Foldery / szybka nawigacja
 alias hom='cd $HOME/ && ls' # przejdź do katalogu domowego
-alias in='cd $HOME/OneDrive/!0\ Inbox/ && ls' # przejdź do folderu Inbox
-alias od='cd $HOME/OneDrive/ && ls' # przejdź do folderu pCloudDrive
-alias odp='cd $HOME/OneDrive/01\ Projects/ && ls' # przejdź do folderu pCloudDrive
-alias oda='cd $HOME/OneDrive/02\ Areas/ && ls' # przejdź do folderu pCloudDrive
-alias odr='cd $HOME/OneDrive/03\ Resources/ && ls' # przejdź do folderu pCloudDrive
+alias in='cd $HOME/!0\ Inbox/ && ls' # przejdź do folderu Inbox
 alias dok='cd $HOME/Dokumenty/ && ls' # przejdź do folderu Dokumenty
-alias odn='cd $HOME/OneDrive/02\ Areas/Notes/ && ls' # przejdź do folderu Dokumenty
+alias obr='cd $HOME/Obrazy/ && ls' # przejdź do folderu Obrazy
+alias wal='cd $HOME/Obrazy/Wallpaper/ && yazi' # przejdź do folderu Wallpaper i otwórz yazi
+alias muz='cd $HOME/Muzyka/ && ls' # przejdź do folderu Muzyka
+alias pob='cd $HOME/Pobrane/ && ls' # przejdź do folderu Muzyka
 alias cob='cd $HOME/Obsidian/ && ls' # przejdź do folderu Obsidian
 alias gh='cd $HOME/GitHub/ && ls' # przejdź do folderu GitHub
 alias ghm='cd $HOME/GitHub/Moje/ && ls' # przejdź do folderu z własnymi repozytoriami
 alias ghf='cd $HOME/GitHub/Moje/fedora/ && ls' # przejdź do folderu repozytorium fedora
 alias ghp='cd $HOME/GitHub/Pobrane/ && ls' # przejdź do folderu z pobranymi repozytoriami
-alias obr='cd $HOME/Obrazy/ && ls' # przejdź do folderu Obrazy
-alias wal='cd $HOME/Obrazy/Wallpaper/ && yazi' # przejdź do folderu Wallpaper i otwórz yazi
-alias muz='cd $HOME/Muzyka/ && ls' # przejdź do folderu Muzyka
-alias pob='cd $HOME/Pobrane/ && ls' # przejdź do folderu Muzyka
 alias dot='cd $HOME/.dotdwm/ && ls' # przejdź do folderu dotfiles
 alias con='cd $HOME/.config && ls' # przejdź do folderu konfiguracji
 alias cbi='cd $HOME/.local/bin && ls' # przejdź do folderu z własnymi skryptami/binarkami

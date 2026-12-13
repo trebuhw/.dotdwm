@@ -128,8 +128,7 @@ keymap = [
 
   # Goto
 	{ on = [ "g", "h" ],       run = "cd ~",                                    desc = "Go to the Home directory" },
-	{ on = [ "g", "i" ],       run = "cd ~/OneDrive/!0 Inbox/",                 desc = "Go to the OneDrive/INBOX directory" },
-	{ on = [ "g", "b" ],       run = "cd ~/OneDrive/",                          desc = "Go to the OneDrive directory" },
+	{ on = [ "g", "i" ],       run = "cd ~/'!0 Inbox'/",                        desc = "Go to the !0 INBOX directory" },
 	{ on = [ "g", "p" ],       run = "cd ~/Pobrane/",                           desc = "Go to the Pobrane directory" },
 	{ on = [ "g", "o" ],       run = "cd ~/Obrazy",                             desc = "Go to the Obrazy directory" },
 	{ on = [ "g", "m" ],       run = "cd ~/Muzyka",                             desc = "Go to the Muzyka directory" },
